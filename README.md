@@ -74,10 +74,8 @@ O `pc help` (ou `pc` sem argumentos) lista todos os comandos e o loop de uso.
 5. Ao terminar: `pc agent hide` (ou `pc live stop`) e apague os prints/gravações que o agente criou — veja `pc-control/AGENTS.md`.
 
 Gravações sem caminho informado vão para `Videos\ModestSky\live_AAAAMMDD_HHMMSS.mp4`; prints sem caminho vão para `%TEMP%\pc\shot_*.png`.
-#testes que fiz:
-mandar o opencode promptar pro claude
-abrir o notas
-e abrir meu jogo
+# testes
+abrir o notas,promptar,abrir apps e talvez editar videos,da pra economizar um tempão com o modestsky
 ## Licença
 
 LGPL 3.0 — veja [`LICENSE`](LICENSE).
