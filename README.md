@@ -1,5 +1,6 @@
 # MODESTSKY
 **ModestSky** é uma skill de controle local do PC para agentes de IA: o agente vê a tela (print), clica, digita, arrasta, rola, segura teclas, abre/foca janelas, usa desktops virtuais e grava a tela ao vivo — tudo pelo chat, sem API key e sem instalar `.exe`.
+<img width="809" height="346" alt="image" src="https://github.com/user-attachments/assets/c5bb583b-e6e6-4c14-98b8-f35452b8a76a" />
 
 Tudo roda com **Windows PowerShell 5.1** e C# compilado em memória (`Add-Type`). O cursor do agente é o ponteiro normal do Windows desenhado num overlay próprio *click-through*; o ponteiro real do usuário não é movido. Nas gravações aparece uma pílula `REC` com botão quadrado de encerrar.
 
